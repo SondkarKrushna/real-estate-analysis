@@ -1,0 +1,4 @@
+project_id = "elyjmmhawkyqukgxwjxm"
+
+[functions."analyze-real-estate"]
+verify_jwt = false
